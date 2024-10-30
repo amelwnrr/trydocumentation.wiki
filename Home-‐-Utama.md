@@ -5,4 +5,4 @@ Welcome to the trydocumentation wiki!
 Here is my table
 
 |Information Type| Description|
----|---
+---|---|---
