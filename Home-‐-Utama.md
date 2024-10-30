@@ -1,5 +1,8 @@
 Welcome to the trydocumentation wiki!
 
-# RPX API Documents
+# Document
 
-This API is used to get employee data from Employee System of RPX!
+Here is my table
+
+|Information Type| Description|
+---|---
