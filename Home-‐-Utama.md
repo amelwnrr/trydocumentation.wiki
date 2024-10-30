@@ -1,9 +1,2 @@
-Welcome to the trydocumentation wiki!
-
-# Document
-
-Here is my table
-
-|Information Type| Description|
----|---|
-|Test|Test 2|Test 3|
+# Apa itu Alpha?
+Alpha merupakan aplikasi yang digunakan untuk memfasilitasi proses pembuatan shipment baik untuk shipment domestic ataupun shipment international.
